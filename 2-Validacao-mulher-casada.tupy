@@ -1,0 +1,6 @@
+cadeia nome,sexo,estadoCivil
+nome<-"Maria"
+sexo<-"F"
+estadoCivil<-"CASADA"
+se(sexo="F"e estadoCivil="CASADA"):
+    escrever("Mulher e Casada")

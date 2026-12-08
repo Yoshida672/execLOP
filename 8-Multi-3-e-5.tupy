@@ -1,0 +1,11 @@
+inteiro num,resto3,resto5
+ler(num)
+resto3<- num mod 3
+resto5<- num mod 5
+se(num!=0):
+    se(resto3=0 e resto5=0):
+        escrever("É multiplo de 3 e 5")
+    senão:
+        escrever("Não é multiplo de 3 e 5")
+senão:
+    escrever("Numero é 0")

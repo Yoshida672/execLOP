@@ -1,0 +1,7 @@
+real num
+ler(num)
+real res <- num mod 2
+se((res)=0.0 ):
+    escrever("Par")
+senão:
+    escrever("Ímpar")

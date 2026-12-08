@@ -1,0 +1,8 @@
+real valor,valorDesconto
+ler(valor)
+
+se(valor>100.0):
+    valorDesconto<-valor*0.90 
+senão:
+    valorDesconto<-valor*0.95
+escrever(valorDesconto)

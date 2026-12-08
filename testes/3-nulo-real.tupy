@@ -1,0 +1,8 @@
+# Teste nulo
+real num1 <- 1.1 # nulo não conclui a operação
+inteiro num2 <- 2+2 
+
+# Somas de tipos diferentes de numero devem conter como resposta o tipo do maior Conjunto
+real res <- num1+num2
+
+escrever(res)

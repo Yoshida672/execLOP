@@ -1,0 +1,33 @@
+real a,b,c 
+cadeia res
+ler(a,b,c)
+
+se(a=b ou b=c ou c=a):
+    se(a=b e b=c):
+        res<- "Todos são iguais"
+    senão:
+        se(a=b):
+            se(b<c):
+                res<-"C é o maior valor"
+            senão:
+                res<- "A e B são os maiores valores"
+        senão:
+            se(a=c):
+                se(c<b):
+                    res<- "B é o maior valor"
+                senão:
+                    res<- "A e C são os maiores valores"
+            senão:
+                se(a<b):
+                    res<- "B e C são os maiores valores"
+                senão:
+                    res<- "A é o maior valor"
+senão:
+    se a>b e a>c:
+        res<- "A é o maior valor"
+    senão:
+        se b>a e b>c:
+            res<- "B é o maior valor"
+        senão:
+            res<- "C é o maior valor"
+escrever(res)

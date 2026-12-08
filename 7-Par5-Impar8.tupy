@@ -1,0 +1,9 @@
+real num,resto 
+ler(num)
+resto<-num mod 2 
+
+se(resto=0.0):
+    num<-num+5
+senão:
+    num<-num+8
+escrever(num)

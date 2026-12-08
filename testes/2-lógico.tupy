@@ -1,0 +1,7 @@
+# Teste lógico
+logico portaAberta 
+
+se (portaAberta == verdadeiro):
+    escrever("Feche a porta")
+senão:
+    escrever("Abra a porta")

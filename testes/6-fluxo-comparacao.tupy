@@ -1,0 +1,22 @@
+inteiro a 
+inteiro b 
+inteiro c 
+cadeia res
+ler(a,b,c)
+
+se(a>b):
+    se(a>c):
+        res <- "a é o maior valor"
+    senão:
+        se(b>c):
+            res<- "b é o maior valor"
+        senão:
+            res<- "c é o maior valor"
+senão:
+    se(b>c):
+        res<-"b é o maior valor"
+    senão:
+        res<-"c é o maior valor"
+escrever(res)
+
+    

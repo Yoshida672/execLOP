@@ -1,0 +1,8 @@
+real saldo,divida <- 10,3
+real novoSaldo<-saldo-divida
+saldo <- novoSaldo
+divida <- 0 
+se (saldo < 0.0 ):
+    escrever("Valor do Saldo é: ",saldo,", Está em divida")
+senão:
+    escrever("Valor do Saldo é: R$",saldo)

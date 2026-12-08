@@ -1,0 +1,10 @@
+logico bool1 <- falso
+logico bool2 <- verdadeiro
+
+se(bool1=bool2):
+    se(bool1=verdadeiro):
+        escrever("VERDADEIROS")
+    senão:
+        escrever("FALSOS")
+senão:
+    escrever("VERDADEIRO E FALSO")

@@ -1,0 +1,9 @@
+real num, res
+
+ler(num)
+
+se(num<0.0):
+    res<-num*3
+senão:
+    res<-num*2
+escrever(res)
